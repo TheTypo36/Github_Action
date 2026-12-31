@@ -13,10 +13,4 @@ jobs:
     steps:
       - name: Welcome & Repository Details
         run: |
-          echo "Welcome to GitHub Actions!"
-          echo "Repository Name: ${{ github.repository }}"
-          echo "Repository Link: ${{ github.server_url }}/${{ github.repository }}"
-          echo "Repository Owner: ${{ github.repository_owner }}"
-          echo "Triggered By (Actor): ${{ github.actor }}"
-          echo "Branch / Ref: ${{ github.ref_name }}"
-          echo "Commit SHA: ${{ github.sha }}"
+          printenv
